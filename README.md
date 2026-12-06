@@ -167,14 +167,10 @@ Testing
 Problem solving
 
 🚀 Version
-Current Version:
-v1.0
-Features:
-
-100 Calculations
-11 Modules
-Fully Working Menu System
-Fully Tested
+Versions:
+v1.0 (available)
+v2.0 (available)
+v3.0 (available)
 
 Author,
 Beyond The Summits, MB
